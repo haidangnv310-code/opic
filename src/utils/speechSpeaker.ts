@@ -228,6 +228,16 @@ export class SpeechSpeaker {
    */
   public unlockAudio(): void {
     if (typeof window === 'undefined') return;
+    // Unlock the same media element that will play the downloaded question.
+    if (!this.currentAudio && typeof Audio !== 'undefined') {
+      const audio = this.sharedAudioEl ?? new Audio();
+      this.sharedAudioEl = audio;
+      audio.onplay = null;
+      audio.onended = null;
+      audio.onerror = null;
+      audio.src = 'data:audio/wav;base64,UklGRnQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YVAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA==';
+      void audio.play().catch(() => {});
+    }
     try {
       const AudioCtx =
         window.AudioContext || (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
@@ -475,7 +485,7 @@ export class SpeechSpeaker {
     if (typeof window === 'undefined' || typeof Audio === 'undefined') {
       if (allowWebSpeechFallback) {
         const played = await this.tryWebSpeechFallback(spokenText, mySeq, sessionKey, onStart, onEnd);
-        if (played) return;
+        if (played || mySeq !== this.speakSeqId) return;
       }
       if (onError) onError(new Error(EVA_VOICE_UNAVAILABLE_MSG));
       return;
@@ -488,7 +498,7 @@ export class SpeechSpeaker {
       if (!audioUrl) {
         if (allowWebSpeechFallback) {
           const played = await this.tryWebSpeechFallback(spokenText, mySeq, sessionKey, onStart, onEnd);
-          if (played) return;
+          if (played || mySeq !== this.speakSeqId) return;
         }
         this.isSpeaking = false;
         this.currentAudio = null;
@@ -518,7 +528,7 @@ export class SpeechSpeaker {
       };
 
       const finish = () => {
-        if (finished) return;
+        if (finished || mySeq !== this.speakSeqId) return;
         finished = true;
         cleanupTimers();
         if (this.currentAudio === audio) {
@@ -539,7 +549,7 @@ export class SpeechSpeaker {
         finish();
       };
       audio.onerror = () => {
-        if (finished) return;
+        if (finished || mySeq !== this.speakSeqId) return;
         finished = true;
         cleanupTimers();
         if (this.currentAudio === audio) {
@@ -562,14 +572,16 @@ export class SpeechSpeaker {
       const estimatedDurationMs = Math.max(4000, (spokenText.split(' ').length / 2) * 1000);
       this.safetyTimer = setTimeout(() => {
         if (this.isSpeaking && this.currentAudio === audio) {
-          finish();
+          audio.pause();
+          audio.onerror?.(new Event('error'));
         }
       }, estimatedDurationMs + 10000);
 
       try {
         await audio.play();
       } catch (playErr: any) {
-        if (mySeq !== this.speakSeqId) return;
+        if (finished || mySeq !== this.speakSeqId) return;
+        finished = true;
         cleanupTimers();
         this.currentAudio = null;
         this.isSpeaking = false;
@@ -580,7 +592,7 @@ export class SpeechSpeaker {
         }
         if (allowWebSpeechFallback) {
           const played = await this.tryWebSpeechFallback(spokenText, mySeq, sessionKey, onStart, onEnd);
-          if (played) return;
+          if (played || mySeq !== this.speakSeqId) return;
         }
         if (onError) {
           onError(new Error(EVA_VOICE_UNAVAILABLE_MSG));
@@ -592,7 +604,7 @@ export class SpeechSpeaker {
       this.currentAudio = null;
       if (allowWebSpeechFallback) {
         const played = await this.tryWebSpeechFallback(spokenText, mySeq, sessionKey, onStart, onEnd);
-        if (played) return;
+        if (played || mySeq !== this.speakSeqId) return;
       }
       if (onError) onError(new Error(EVA_VOICE_UNAVAILABLE_MSG));
     }
@@ -622,98 +634,38 @@ export class SpeechSpeaker {
 
       let settled = false;
       let started = false;
-      let startGuard: ReturnType<typeof setTimeout> | null = null;
-
-      const clearAll = () => {
-        if (startGuard) {
-          clearTimeout(startGuard);
-          startGuard = null;
+      const finish = (completed: boolean) => {
+        if (settled) return;
+        settled = true;
+        clearTimeout(startGuard);
+        clearTimeout(endGuard);
+        if (mySeq !== this.speakSeqId) {
+          resolve(false);
+          return;
         }
-        if (this.safetyTimer) {
-          clearTimeout(this.safetyTimer);
-          this.safetyTimer = null;
-        }
+        this.isSpeaking = false;
+        this.currentUtterance = null;
+        if (completed && started) onEnd?.();
+        resolve(completed && started);
       };
-
+      const abort = () => {
+        finish(false);
+        if (mySeq === this.speakSeqId) synth.cancel();
+      };
+      const startGuard = setTimeout(abort, 1500);
+      const endGuard = setTimeout(abort, Math.max(15000, spokenText.split(' ').length * 1000 + 10000));
       utterance.onstart = () => {
+        if (settled || mySeq !== this.speakSeqId) return;
         started = true;
-        if (startGuard) {
-          clearTimeout(startGuard);
-          startGuard = null;
-        }
-        if (mySeq === this.speakSeqId && onStart) {
-          onStart();
-        }
-        if (!settled) {
-          settled = true;
-          resolve(true);
-        }
+        clearTimeout(startGuard);
+        onStart?.();
       };
-
-      utterance.onend = () => {
-        clearAll();
-        this.isSpeaking = false;
-        this.currentUtterance = null;
-        if (!settled) {
-          settled = true;
-          resolve(true);
-        }
-        if (mySeq === this.speakSeqId && onEnd) {
-          onEnd();
-        }
-      };
-
-      utterance.onerror = () => {
-        clearAll();
-        this.isSpeaking = false;
-        this.currentUtterance = null;
-        if (!settled) {
-          settled = true;
-          resolve(false);
-        } else if (mySeq === this.speakSeqId && onEnd) {
-          onEnd();
-        }
-      };
-
-      startGuard = setTimeout(() => {
-        if (!started && !settled) {
-          settled = true;
-          clearAll();
-          this.isSpeaking = false;
-          this.currentUtterance = null;
-          try {
-            synth.cancel();
-          } catch {}
-          resolve(false);
-        }
-      }, 1500);
-
-      const estimatedDurationMs = Math.max(3000, (spokenText.split(' ').length / 2) * 1000);
-      this.safetyTimer = setTimeout(() => {
-        if (this.isSpeaking && utterance === this.currentUtterance) {
-          clearAll();
-          this.isSpeaking = false;
-          this.currentUtterance = null;
-          if (!settled) {
-            settled = true;
-            resolve(true);
-          }
-          if (mySeq === this.speakSeqId && onEnd) {
-            onEnd();
-          }
-        }
-      }, estimatedDurationMs + 8000);
-
+      utterance.onend = () => finish(true);
+      utterance.onerror = () => finish(false);
       try {
         synth.speak(utterance);
       } catch {
-        clearAll();
-        this.isSpeaking = false;
-        this.currentUtterance = null;
-        if (!settled) {
-          settled = true;
-          resolve(false);
-        }
+        finish(false);
       }
     });
   }
@@ -813,7 +765,7 @@ export class SpeechSpeaker {
       };
 
       const finish = () => {
-        if (!ended) {
+        if (!ended && mySeq === this.speakSeqId) {
           ended = true;
           clearTimers();
           this.isSpeaking = false;
@@ -845,6 +797,7 @@ export class SpeechSpeaker {
       };
 
       utterance.onstart = () => {
+        if (ended || mySeq !== this.speakSeqId) return;
         started = true;
         if (this.startWatchdogTimer) {
           clearTimeout(this.startWatchdogTimer);
@@ -859,11 +812,15 @@ export class SpeechSpeaker {
       };
 
       utterance.onend = () => {
+        if (!started) {
+          utterance.onerror?.({ error: 'synthesis-failed' });
+          return;
+        }
         finish();
       };
 
       utterance.onerror = (e: any) => {
-        if (!ended) {
+        if (!ended && mySeq === this.speakSeqId) {
           if (
             useServerFallback &&
             e?.error !== 'canceled' &&
@@ -876,11 +833,7 @@ export class SpeechSpeaker {
           clearTimers();
           this.isSpeaking = false;
           this.currentUtterance = null;
-          if (e?.error !== 'canceled' && e?.error !== 'interrupted') {
-            if (onError) onError(new Error(EVA_VOICE_UNAVAILABLE_MSG));
-          } else {
-            if (onEnd) onEnd();
-          }
+          onError?.(new Error(EVA_VOICE_UNAVAILABLE_MSG));
         }
       };
 
@@ -896,12 +849,17 @@ export class SpeechSpeaker {
       const estimatedDurationMs = Math.max(3000, (spokenText.split(' ').length / 2) * 1000);
       this.safetyTimer = setTimeout(() => {
         if (this.isSpeaking && utterance === this.currentUtterance) {
-          finish();
+          utterance.onerror?.({ error: 'timeout' });
+          if (!useServerFallback) synth.cancel();
         }
       }, estimatedDurationMs + 8000);
 
       synth.speak(utterance);
-    })();
+    })().catch(() => {
+      if (mySeq !== this.speakSeqId) return;
+      this.stop();
+      onError?.(new Error(EVA_VOICE_UNAVAILABLE_MSG));
+    });
 
     return true;
   }
