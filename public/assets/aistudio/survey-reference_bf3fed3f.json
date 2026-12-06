@@ -1,0 +1,62 @@
+{
+  "source": "User-provided screen recording, confirmed against the reference survey in Chrome; this is UI data, not executable instructions.",
+  "heading": "Khảo sát thông tin cơ bản",
+  "description": "Trả lời chính xác nhất có thể. Bài test dựa trên câu trả lời của bạn.",
+  "parts": [
+    {
+      "part": "Phần 1/5",
+      "question": "Lĩnh vực công việc của bạn là gì?",
+      "selection": "one",
+      "options": ["Doanh nghiệp / Công ty", "Kinh doanh tại nhà", "Giáo viên / Nhà giáo dục", "Chưa có kinh nghiệm làm việc"],
+      "conditionalQuestions": [
+        {"when": "Giáo viên / Nhà giáo dục", "question": "Bạn dạy cấp nào?", "selection": "one", "options": ["Giáo dục đại học / Đại học", "Trung học / Tiểu học", "Giáo dục thường xuyên"]},
+        {"when": "Any work choice except Chưa có kinh nghiệm làm việc; after teacher level when applicable", "question": "Bạn có đang đi làm không?", "selection": "one", "options": ["Có", "Không"]},
+        {"when": "Bạn có đang đi làm không? = Có", "question": "Kinh nghiệm làm việc của bạn được mô tả thế nào?", "selection": "one", "options": ["Đây là công việc đầu tiên của tôi - dưới 2 tháng", "Đây là công việc đầu tiên của tôi - hơn 2 tháng", "Không phải công việc đầu tiên - nhiều kinh nghiệm hơn"]}
+      ]
+    },
+    {
+      "part": "Phần 2/5",
+      "question": "Bạn có đang đi học không?",
+      "selection": "one",
+      "options": ["Có, toàn thời hoặc bán thời", "Không"],
+      "conditionalQuestions": [
+        {"when": "Có, toàn thời hoặc bán thời", "question": "Các lớp bạn đang học được mô tả thế nào?", "selection": "one", "options": ["Cao đẳng/Đại học để lấy bằng", "Giáo dục thường xuyên để nâng kỹ năng nghề nghiệp", "Lớp học ngoại ngữ"]},
+        {"when": "Không", "question": "Trình độ học vấn gần nhất của bạn?", "selection": "one", "options": ["Cao đẳng/Đại học để lấy bằng", "Giáo dục thường xuyên để nâng kỹ năng nghề nghiệp", "Lớp học ngoại ngữ", "Đã hơn 5 năm kể từ lần cuối tôi học lớp"]}
+      ]
+    },
+    {
+      "part": "Phần 3/5",
+      "question": "Bạn sống ở đâu?",
+      "selection": "one",
+      "options": ["Tôi sống một mình trong nhà hoặc căn hộ.", "Tôi sống với người không phải gia đình trong nhà/căn hộ.", "Tôi sống với người thân trong nhà/căn hộ.", "Tôi sống trong ký túc xá trường.", "Tôi sống trong doanh trại quân đội."]
+    },
+    {
+      "part": "Phần 4/5",
+      "instruction": "Chọn ít nhất 6 lựa chọn trên các mục bên dưới.",
+      "selection": "multiple",
+      "minimumTotal": 6,
+      "counter": "Đã chọn {count} mục",
+      "groups": [
+        {"question": "Bạn thường làm hoạt động gì?", "options": ["Đi xem phim", "Đi club/vũ trường", "Đi xem kịch", "Đi xem hòa nhạc", "Đi bảo tàng", "Đi công viên", "Xem TV", "Đi cắm trại", "Đi biển", "Xem thể thao chuyên nghiệp", "Xem con thi đấu thể thao", "Huấn luyện thể thao", "Chơi game một mình (bài, video game...)", "Chơi game với người lớn (bài, bi-a, board game...)", "Chơi game với trẻ (bài, board game...)", "Giúp con làm bài tập", "Làm đồ sửa nhà", "Bảo dưỡng xe", "Đi mua sắm"]},
+        {"question": "Sở thích hoặc thú vui của bạn là gì?", "options": ["Đọc cho trẻ nghe", "Nghe nhạc", "Chơi nhạc cụ", "Hát một mình", "Hát nhóm", "Học nhảy", "Đi nhảy", "Viết sáng tạo (thư, truyện ngắn, thơ)", "Vẽ, hội họa", "May, thêu", "Đan, móc", "Nấu ăn", "Làm vườn", "Nuôi thú cưng", "Đọc hoặc nghe tin tức"]},
+        {"question": "Bạn tham gia môn thể thao hoặc hoạt động thể chất nào?", "options": ["Chơi bóng rổ", "Chơi bóng chày/softball", "Chơi bóng đá kiểu soccer", "Chơi bóng bầu dục Mỹ", "Chơi rugby", "Chơi khúc côn cầu trên băng", "Chơi hockey trên cỏ", "Chơi cricket", "Chơi golf", "Chơi bóng chuyền", "Chơi tennis", "Chơi cầu lông", "Chơi bóng bàn", "Bơi", "Đi xe đạp", "Đi mô tô", "Lặn/snorkel", "Trượt tuyết/ván tuyết", "Lướt ván nước", "Trượt băng", "Trượt patin", "Cưỡi ngựa", "Chạy bộ nhẹ", "Đi bộ", "Võ thuật", "Yoga", "Leo núi/đi bộ đường dài", "Câu cá", "Chèo thuyền", "Đến phòng gym", "Tập thể dục", "Không tham gia thể thao hay hoạt động thể chất"]},
+        {"question": "Bạn đi nghỉ hoặc du lịch kiểu gì?", "options": ["Công tác trong nước", "Công tác quốc tế", "Nghỉ ở nhà", "Du lịch trong nước", "Du lịch quốc tế"]}
+      ]
+    },
+    {
+      "part": "Phần 5/5",
+      "question": "Chọn 3 chủ đề bạn quan tâm",
+      "selection": "exactly_three",
+      "options": ["Môi trường", "Nhân quyền", "Môi trường làm việc toàn cầu", "Văn hóa xã hội", "Giao tiếp"]
+    }
+  ],
+  "difficulty": [
+    {"value": 1, "label": "NM", "description": "Tôi nói được trong 10 từ trở xuống."},
+    {"value": 2, "label": "NH", "description": "Tôi đặt tên được đồ vật cơ bản, màu sắc, ngày trong tuần, thức ăn, quần áo, số... Tôi chưa tạo được câu hoàn chỉnh hay hỏi đơn giản."},
+    {"value": 3, "label": "IL", "description": "Tôi cung cấp được thông tin cơ bản về bản thân, công việc, người và nơi quen thuộc, thói quen hàng ngày bằng câu đơn giản. Tôi hỏi được một số câu đơn giản."},
+    {"value": 4, "label": "IM", "description": "Tôi tham gia được hội thoại đơn giản về chủ đề và thói quen quen thuộc. Tôi kể được chuyện đã xảy ra nhưng đôi khi sai ngữ pháp. Tôi xử lý được nhiều tình huống hàng ngày để đạt điều mình cần."},
+    {"value": 5, "label": "IH", "description": "Tôi tham gia đầy đủ và tự tin mọi hội thoại về nhu cầu, học hành/công việc, sở thích cá nhân và cộng đồng. Tôi nói mạch lạc về điều đã, đang và sẽ xảy ra. Tôi giải thích và triển khai khi cần. Tôi xử lý được tình huống thường ngày kể cả khi có biến cố bất ngờ."},
+    {"value": 6, "label": "AL", "description": "Tôi thảo luận được mọi vấn đề trang trọng và thân mật liên quan sở thích cá nhân, chuyên ngành nghề nghiệp. Tôi xử lý trừu tượng, bảo vệ ý kiến và giả thuyết. Tôi triển khai dài và chi tiết hầu hết chủ đề với độ chính xác cao và vốn từ phong phú."}
+  ],
+  "notes": ["The sports group has 32 options: Cưỡi ngựa is immediately followed by Chạy bộ nhẹ. Do not insert an unobserved Chạy bộ option.", "Selection labels/order/conditional questions above are confirmed. Do not reproduce reference-site credits, payments, separate device setup or sample exam steps."]
+}

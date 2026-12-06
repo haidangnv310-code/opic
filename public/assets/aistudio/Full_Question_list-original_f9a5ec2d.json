@@ -1,0 +1,1934 @@
+{
+  "schemaVersion": 1,
+  "sourceFileName": "Full_Question_list.xlsx",
+  "sourceFileSha256": "4e04cf4505f309c3f3ec808158670a35dacdf5ee7e243c32710caffc6e75935f",
+  "sourceSheet": "Question list",
+  "questionCount": 275,
+  "questions": [
+    {
+      "row": 2,
+      "type": "Combo",
+      "topic": "HOUSING ",
+      "questionTypes": "Description",
+      "question": "1. I would like to know where you live. Can you describe your home to me? What does it look like? How many rooms does it have? (1 phút) "
+    },
+    {
+      "row": 3,
+      "type": "Combo",
+      "topic": "HOUSING ",
+      "questionTypes": "Routine",
+      "question": "2. What is your normal routine at home? What do you usually do on weekdays and what do you do on weekends? (1 phút) "
+    },
+    {
+      "row": 4,
+      "type": "Combo",
+      "topic": "HOUSING ",
+      "questionTypes": "Comparison",
+      "question": "3. Describe the home you lived in as a child. How was it different from the home you live in now? (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 5,
+      "type": "Combo",
+      "topic": "HOUSING ",
+      "questionTypes": "Description",
+      "question": "4. I would like to know where you live. Talk about the different rooms in your home. Tell me about your favorite room. What does it look like? (1 phút) "
+    },
+    {
+      "row": 6,
+      "type": "Combo",
+      "topic": "HOUSING ",
+      "questionTypes": "Routine",
+      "question": "5. What kinds of things do you do to keep your house clean and comfortable? What kinds of housework do you do at home? (1 phút) "
+    },
+    {
+      "row": 7,
+      "type": "Combo",
+      "topic": "HOUSING ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "6. We sometimes want to change something in our home, maybe get new furniture or do some painting or decorating. Tell me about one change that you made to your home. Tell me why you decided to make that change and everything you had to do to make that change happen. (1 phút) "
+    },
+    {
+      "row": 8,
+      "type": "Combo",
+      "topic": "HOUSING ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "7. There are always problems that happen in any home. Things break, projects do not go as planned, or people you live with do not cooperate. Tell me about some problems or issues you had in your home. (1 phút) "
+    },
+    {
+      "row": 9,
+      "type": "Combo",
+      "topic": "HOUSING ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "8. Pick one of those problems and explain everything that happened. When did it occur and what caused the problem? Explain in detail everything you did to resolve the situation. (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 10,
+      "type": "Combo",
+      "topic": "HOUSING ",
+      "questionTypes": "Routine",
+      "question": "9. I would like to talk about where you live. Tell me about the different responsibilities in your home. Who is responsible for what? How are these things done? (1 phút) "
+    },
+    {
+      "row": 11,
+      "type": "Combo",
+      "topic": "HOUSING ",
+      "questionTypes": "Preference",
+      "question": "10. Can you tell me about the household appliances in your house? What is your favorite one among them? Why do you like it the most? (1 phút) "
+    },
+    {
+      "row": 12,
+      "type": "Combo",
+      "topic": "HOUSING ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "11. Tell me about the responsibilities you had at home when you were a child. What did your parents expect you to do? How did you handle those responsibilities? (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 13,
+      "type": "Combo",
+      "topic": "HOUSING ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "12. Give me an example of a time when you didn’t fulfill the responsibilities when you were a child, what happened after that? (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 14,
+      "type": "Combo",
+      "topic": "FURNITURE ",
+      "questionTypes": "Description",
+      "question": "1. Tell me about the furniture you have in your home. Is there a piece of furniture that is your favorite (1 phút) "
+    },
+    {
+      "row": 15,
+      "type": "Combo",
+      "topic": "FURNITURE ",
+      "questionTypes": "Routine",
+      "question": "2. Tell me about how you use your furniture on a typical day. What kinds of things do you do with your furniture? (1 phút) "
+    },
+    {
+      "row": 16,
+      "type": "Combo",
+      "topic": "FURNITURE ",
+      "questionTypes": "Comparison",
+      "question": "3. Tell me about the furniture you had at home when you were a child. Was there anything different from the furniture that you use today? (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 17,
+      "type": "Combo",
+      "topic": "FURNITURE ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "4. Tell me about a time when you had a problem with your furniture. Perhaps it could have gotten damaged for some reason. Tell me what exactly happened and how you solved the problem (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 18,
+      "type": "Combo",
+      "topic": "MUSIC ",
+      "questionTypes": "Preference",
+      "question": "1. You indicated in the survey that you listen to music. What kinds of music do you listen to? Who are some of your favorite musicians or composers? (1 phút) "
+    },
+    {
+      "row": 19,
+      "type": "Combo",
+      "topic": "MUSIC ",
+      "questionTypes": "Routine",
+      "question": "2. When and where do you usually go to listen to music? Do you listen to the radio? Do you go to concerts? Tell me about the different ways you enjoy music. (1 phút) "
+    },
+    {
+      "row": 20,
+      "type": "Combo",
+      "topic": "MUSIC ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "3. When did you first become interested in music? What kinds of music did you like at first? Tell me how your interest in music developed from your childhood until today. (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 21,
+      "type": "Combo",
+      "topic": "MUSIC ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "4. Could you think back to a particularly memorable time when you heard live music? When was it? Where were you? Who were you with? What happened that made that performance so memorable? (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 22,
+      "type": "Combo",
+      "topic": "MOVIES ",
+      "questionTypes": "Preference",
+      "question": "1. You indicated in the survey that you like to watch movies. What kinds of movies do you like to watch? Why do you like those types of movies? (1 phút) "
+    },
+    {
+      "row": 23,
+      "type": "Combo",
+      "topic": "MOVIES ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "2. Tell me about when you went to see the movies recently. Who did you go with and how was that day? What did you do before the movie and what did you do after? (1 phút) "
+    },
+    {
+      "row": 24,
+      "type": "Combo",
+      "topic": "MOVIES ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "3. Tell me about a memorable movie that you watched in the past. What was it about? What was special about that movie? (1 phút) "
+    },
+    {
+      "row": 25,
+      "type": "Combo",
+      "topic": "MOVIES ",
+      "questionTypes": "Description",
+      "question": "4. Tell me about the movie theater you typically go to. What is it like? Describe a movie theater you often visit in as much detail as possible. (1 phút) "
+    },
+    {
+      "row": 26,
+      "type": "Combo",
+      "topic": "PARKS ",
+      "questionTypes": "Description",
+      "question": "1. You indicated in the survey that you go to parks with adults. Tell me about the kinds of parks that you like to visit. What do the parks look like? (1 phút) "
+    },
+    {
+      "row": 27,
+      "type": "Combo",
+      "topic": "PARKS ",
+      "questionTypes": "Routine",
+      "question": "2. Describe what a typical visit to a park is like for you. Tell me about the things you do and see at parks. (1 phút) "
+    },
+    {
+      "row": 28,
+      "type": "Combo",
+      "topic": "PARKS ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "3. Tell me about the last time you went to a park. Which park was it? When was it that you went? Tell me everything you did from the moment you arrived at the park to the time you left (1 phút) "
+    },
+    {
+      "row": 29,
+      "type": "Combo",
+      "topic": "PARKS ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "4. Tell me about a memorable experience you had at a park. Maybe there was a special event, or maybe something unexpected happened. Begin by giving me some background about when and where it was. And then, give me all the details about what happened. (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 30,
+      "type": "Combo",
+      "topic": "PARKS ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "5. How did you first start going to parks? What made you visit parks in the first place? Why do you go to parks now? (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 31,
+      "type": "Combo",
+      "topic": "WALKING ",
+      "questionTypes": "Routine",
+      "question": "1. You indicated in the survey that you like to take walks. Talk about the things you do when you go for walks. Where do you normally go and how do you feel after taking walks? (1 phút) (Tương tự câu 2 Park) "
+    },
+    {
+      "row": 32,
+      "type": "Combo",
+      "topic": "WALKING ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "2. Tell me about the last time you went for a walk. Where did you go and what happened? What did you do to prepare for the walk? What did you do after you were done? (1 phút) (Tương tự câu 3 Park) "
+    },
+    {
+      "row": 33,
+      "type": "Combo",
+      "topic": "WALKING ",
+      "questionTypes": "Comparison",
+      "question": "3. Now, tell me why you started to take walks in the first place. How has your interest in taking walks changed over the years? Why do you take walks now? (1 phút 30s - 2 phút) (Tương tự câu 5 Park) "
+    },
+    {
+      "row": 34,
+      "type": "Combo",
+      "topic": "BEACH ",
+      "questionTypes": "Description",
+      "question": "1. You indicated that you like to go to the beach. Tell me about a beach that you like to go to. What does this place look like? (1 phút) "
+    },
+    {
+      "row": 35,
+      "type": "Combo",
+      "topic": "BEACH ",
+      "questionTypes": "Routine",
+      "question": "2. What types of things do you like to do when you go to the beach? Tell me about the activities you typically do when you go to the beach. (1 phút) "
+    },
+    {
+      "row": 36,
+      "type": "Combo",
+      "topic": "BEACH ",
+      "questionTypes": "Description",
+      "question": "3. Tell me about a particularly memorable or beautiful beach that you visited. What did this place look like? What was your impression of that place? (1 phút 30s - 2 phút) (Tương tự câu 1) "
+    },
+    {
+      "row": 37,
+      "type": "Combo",
+      "topic": "BEACH ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "4. Tell me about a particularly memorable trip to the beach. Who were you with? What did you do there? What made this trip to the beach more memorable than others? Tell me everything about this trip to the beach. (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 38,
+      "type": "Combo",
+      "topic": "DOMESTIC TRIPS ",
+      "questionTypes": "Preference",
+      "question": "1. You indicated in the survey that you take vacations domestically. Tell me about some of the places you like to travel to and why you like going there. (1 phút) (Tương tự câu 1 Beach nhưng nêu 2 bãi biển rồi tả chung) "
+    },
+    {
+      "row": 39,
+      "type": "Combo",
+      "topic": "DOMESTIC TRIPS ",
+      "questionTypes": "Routine",
+      "question": "2. Can you tell me about the things you do in order to prepare for trips? (1 phút) "
+    },
+    {
+      "row": 40,
+      "type": "Combo",
+      "topic": "DOMESTIC TRIPS ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "3. Traveling can lead to many kinds of interesting, funny and unexpected experiences. Tell me about one travel experience you had that was unforgettable. Start by telling me when this happened, where you were, and who you were with. And then, tell me about all the things that happened that made this experience so memorable. (1 phút 30s - 2 phút) (Tương tự câu 4 Beach) "
+    },
+    {
+      "row": 41,
+      "type": "Combo",
+      "topic": "DOMESTIC TRIPS ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "4. Tell me about some of the trips that you took in your youth. Where did you go? Who did you go with? And what did you do or see during those early trips? (1 phút 30s - 2 phút) (Gộp câu 1 và câu 2 Beach) "
+    },
+    {
+      "row": 42,
+      "type": "Combo",
+      "topic": "OVERSEAS TRIPS ",
+      "questionTypes": "Description",
+      "question": "1. You indicated in the survey that you take vacations internationally. Could you describe for me one of the countries you have visited? What did it look like and what were the people like there? (1 phút) "
+    },
+    {
+      "row": 43,
+      "type": "Combo",
+      "topic": "OVERSEAS TRIPS ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "2. Tell me about your first trip to another country or city. When did you go? Where did you visit? What did you do there? Who did you go with? Tell me everything about that trip with lots of details. (1 phút) "
+    },
+    {
+      "row": 44,
+      "type": "Combo",
+      "topic": "OVERSEAS TRIPS ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "3. Sometimes, something out of the ordinary happens while traveling. I wonder if you have ever experienced anything surprising, unexpected or unusual during a trip. Tell me about that experience. Start by telling when and where you were traveling, and then give me all the details of that experience. (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 45,
+      "type": "Combo",
+      "topic": "OVERSEAS TRIPS ",
+      "questionTypes": "Description",
+      "question": "4. Think about another country that you visited when you were young. Describe what that country was like with lots of details. What were your impressions of the place? (1 phút) "
+    },
+    {
+      "row": 46,
+      "type": "Combo",
+      "topic": "OVERSEAS TRIPS ",
+      "questionTypes": "Description",
+      "question": "5. Tell me about a popular place tourists like to go to when traveling outside your country. Why do they like visiting those locations? (1 phút) "
+    },
+    {
+      "row": 47,
+      "type": "Combo",
+      "topic": "VACATIONS AT HOME ",
+      "questionTypes": "Routine",
+      "question": "1. You indicated that you take vacations at home. Who are the people you meet and spend time with on your vacation? (1 phút) "
+    },
+    {
+      "row": 48,
+      "type": "Combo",
+      "topic": "VACATIONS AT HOME ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "2. Describe exactly what you did during your last vacation at home. Tell me what you did from the first to the last day. Talk about all the people you saw and what you did with them. (1 phút) "
+    },
+    {
+      "row": 49,
+      "type": "Combo",
+      "topic": "VACATIONS AT HOME ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "3. Could you tell me about an unusual or unexpected experience you had during a vacation you had at home? What happened? Who was involved? Why was this experience so memorable? (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 50,
+      "type": "Combo",
+      "topic": "GEOGRAPHY ",
+      "questionTypes": "Description",
+      "question": "1. Describe your country’s geography for me. Are there mountains, lakes or rivers? What is your country like? (1 phút) "
+    },
+    {
+      "row": 51,
+      "type": "Combo",
+      "topic": "GEOGRAPHY ",
+      "questionTypes": "Description",
+      "question": "2. I would like you to pick a favorite place in your country from your childhood. Describe that place in detail. What was your memory of that place? (1 phút) "
+    },
+    {
+      "row": 52,
+      "type": "Combo",
+      "topic": "GEOGRAPHY ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "3. People often have memorable or moving experiences when they explore their country’s geography. You might have climbed a famous mountain or might have been to a beautiful beach. Tell me a memorable story of when you visited a natural place in your country. (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 53,
+      "type": "Combo",
+      "topic": "GEOGRAPHY ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "4. Tell me about an early memory of your country's geography. Perhaps it was a special place or an important landmark. What were your memories about that place? (1 phút) "
+    },
+    {
+      "row": 54,
+      "type": "Combo",
+      "topic": "WEATHER ",
+      "questionTypes": "Description",
+      "question": "1. Tell me about the weather where you live. What is the weather like in each season? Which season do you personally like most? (1 phút) "
+    },
+    {
+      "row": 55,
+      "type": "Combo",
+      "topic": "WEATHER ",
+      "questionTypes": "Description",
+      "question": "2. How is the weather today where you are? Is it cold, or is it warm? Talk about today’s weather in detail. (1 phút) "
+    },
+    {
+      "row": 56,
+      "type": "Combo",
+      "topic": "WEATHER ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "3. Severe weather conditions can do a lot of damage. Tell me about an experience you had related to severe weather conditions. Perhaps a city was flooded, or maybe businesses or schools were closed due to heavy snow. What was the problem? How did people deal with the situation? (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 57,
+      "type": "Combo",
+      "topic": "WEATHER ",
+      "questionTypes": "Comparison",
+      "question": "4. How has the weather in your country changed over the years? What was the weather like when you were a child? How was it different from the weather now? (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 58,
+      "type": "Combo",
+      "topic": "INTERNET ",
+      "questionTypes": "Description",
+      "question": "1. What do people normally do on the internet? Do they play games, watch television, or watch movies? Talk about all the things people do online. (1 phút) "
+    },
+    {
+      "row": 59,
+      "type": "Combo",
+      "topic": "INTERNET ",
+      "questionTypes": "Routine",
+      "question": "2. What do you usually do on the internet? Do you like to shop online? Do you like sharing videos with other people? Tell me about everything that you do online (1 phút) (Tương tự câu 1) "
+    },
+    {
+      "row": 60,
+      "type": "Combo",
+      "topic": "INTERNET ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "3. Tell me about your early experience of surfing the internet. What do you remember particularly about that experience? (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 61,
+      "type": "Combo",
+      "topic": "INTERNET ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "4. I’m sure you have things that you remember seeing on the internet. Talk about a memorable posting that you saw on the internet. Why was it memorable for you? (1 phút) "
+    },
+    {
+      "row": 62,
+      "type": "Combo",
+      "topic": "PHONES ",
+      "questionTypes": "Preference",
+      "question": "1. What do you like most about your phone? Maybe you like the camera or maybe you like certain applications. Tell me why you like those features. (1 phút) "
+    },
+    {
+      "row": 63,
+      "type": "Combo",
+      "topic": "PHONES ",
+      "questionTypes": "Routine",
+      "question": "2. What do you do on your phone besides talking to people? Do you make updates on your social media page? Do you play games? Tell me what you typically do on your phone. (1 phút) "
+    },
+    {
+      "row": 64,
+      "type": "Combo",
+      "topic": "PHONES ",
+      "questionTypes": "Routine",
+      "question": "3. I would like to know about the phone calls that you make. What kinds of things do you talk about with your friends over the phone? (1 phút) "
+    },
+    {
+      "row": 65,
+      "type": "Combo",
+      "topic": "PHONES ",
+      "questionTypes": "Comparison",
+      "question": "4. Tell me about the first phone you used. How was it different from the phone you use now (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 66,
+      "type": "Combo",
+      "topic": "PHONES ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "5. Tell me about a time when you had trouble while using your phone what was the problem and how did you deal with it (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 67,
+      "type": "Combo",
+      "topic": "PHONES ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "6. How did you get to pick your current phone? Did someone recommend that phone to you? What were some things that made you buy that phone? (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 68,
+      "type": "Combo",
+      "topic": "TECHNOLOGY ",
+      "questionTypes": "Description",
+      "question": "1. What kinds of technology do people typically use in your country? Do people use computers, cell phones or hand-held devices? What are some common forms of technology that people use? (1 phút) "
+    },
+    {
+      "row": 69,
+      "type": "Combo",
+      "topic": "TECHNOLOGY ",
+      "questionTypes": "Routine",
+      "question": "2. What piece of technology do you use most often? Do you use computers or mobile phones? Tell me about the most typical type of technology you use every day (1 phút) (Tương tự câu 2 Phone) "
+    },
+    {
+      "row": 70,
+      "type": "Combo",
+      "topic": "TECHNOLOGY ",
+      "questionTypes": "Comparison",
+      "question": "3. Technology has definitely changed over time. Tell me about an early memory that you have about a piece of technology. It could be a computer or a mobile phone from many years ago. How has that technology changed over time? (1 phút 30s - 2 phút) (Tương tự câu 4 Phone) "
+    },
+    {
+      "row": 71,
+      "type": "Combo",
+      "topic": "TECHNOLOGY ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "4. Problems often come up because of our dependence on technology. Think about a time when you experienced a problem because some piece of technology was not working properly. Maybe your computer crashed or maybe your cell phone had no service. Tell me about a time when you had some kind of problem getting technology to work. (1 phút 30s - 2 phút) (Tương tự câu 5 Phone) "
+    },
+    {
+      "row": 72,
+      "type": "Combo",
+      "topic": "TRANSPORTATION ",
+      "questionTypes": "Description",
+      "question": "1. Tell me about how people get around in your country. Do they drive their own cars or take trains? What are some typical means of transportation to get around? (1 phút) "
+    },
+    {
+      "row": 73,
+      "type": "Combo",
+      "topic": "TRANSPORTATION ",
+      "questionTypes": "Routine",
+      "question": "2. What means of transportation do you use to get around? Do you drive your own car or take public transportation? (1 phút) "
+    },
+    {
+      "row": 74,
+      "type": "Combo",
+      "topic": "TRANSPORTATION ",
+      "questionTypes": "Comparison",
+      "question": "3. How did you travel when you were a child? Were the types of transportation different back then? Describe for me how people used to get around in your city or town. (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 75,
+      "type": "Combo",
+      "topic": "TRANSPORTATION ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "4. Problems related to transportation often arise. Cars break down, trains run late or traffic could get bad. Tell me about a transportation problem that you once had. What did you do to deal with the situation? (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 76,
+      "type": "Combo",
+      "topic": "HOLIDAY ",
+      "questionTypes": "Description",
+      "question": "1. Tell me about some popular holidays in your country.Where do people typically celebrate these holidays? What kinds of things do they do to celebrate? (1 phút) "
+    },
+    {
+      "row": 77,
+      "type": "Combo",
+      "topic": "HOLIDAY ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "2. Talk about a holiday memory from your childhood. Tell me where you were and what that place looked like. Tell me everything that you remember from that holiday scene. (1 phút) "
+    },
+    {
+      "row": 78,
+      "type": "Combo",
+      "topic": "HOLIDAY ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "3. Talk about the most recent holiday you celebrated. Why was that holiday memorable? Was there anything special about that day? Talk about why that holiday was particularly unforgettable. (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 79,
+      "type": "Combo",
+      "topic": "HOLIDAY ",
+      "questionTypes": "Description",
+      "question": "4. What are some holidays in your country? What do people do during these holidays? What is special about them? (1 phút) (Tương tự câu 1) "
+    },
+    {
+      "row": 80,
+      "type": "Combo",
+      "topic": "GATHERINGS ",
+      "questionTypes": "Description",
+      "question": "1. Talk about gatherings or celebrations in your country. What do people do when they get together to celebrate things? (1 phút) (Tương tự câu 1 Holiday) "
+    },
+    {
+      "row": 81,
+      "type": "Combo",
+      "topic": "GATHERINGS ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "2. What did you do at your last gathering or celebration? What was the occasion? Give me all the details (1 phút) (Tương tự câu 2 Holiday) "
+    },
+    {
+      "row": 82,
+      "type": "Combo",
+      "topic": "GATHERINGS ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "3. Talk about a memorable incident that happened at a gathering or a celebration. Why was it so memorable or unforgettable? (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 83,
+      "type": "Combo",
+      "topic": "GATHERINGS ",
+      "questionTypes": "Description",
+      "question": "4. Where do people usually have celebrations or parties in your area? Is it at someone’s home, a park, or some place else? Tell me everything about that place in as much detail as you can. (1 phút) "
+    },
+    {
+      "row": 84,
+      "type": "Combo",
+      "topic": "FOOD ",
+      "questionTypes": "Description",
+      "question": "1. What are some of the popular dishes in your country? Tell me about a particular dish. What is special about it? Please describe it in detail. (1 phút) "
+    },
+    {
+      "row": 85,
+      "type": "Combo",
+      "topic": "FOOD ",
+      "questionTypes": "Routine",
+      "question": "2. What do you eat on a regular day? Tell me everything that you eat in detail. (1 phút) "
+    },
+    {
+      "row": 86,
+      "type": "Combo",
+      "topic": "FOOD ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "3. Tell me about a memorable experience you had while eating something. It could have been something good or bad. What happened? Why was it so memorable or special? Tell me everything in as much detail as possible. (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 87,
+      "type": "Combo",
+      "topic": "FOOD ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "4. When was the last time you had some healthy food? Who was it with and how did you feel? What was special about that experience? (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 88,
+      "type": "Combo",
+      "topic": "HEALTH ",
+      "questionTypes": "Comparison",
+      "question": "1. Ideas on what good health is and how to maintain health change frequently. What did people do to maintain good health when you were a child? What was considered to be a healthy diet at that time? How did people usually exercise? Describe how people’s thoughts on what is healthy have changed over time. (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 89,
+      "type": "Combo",
+      "topic": "HEALTH ",
+      "questionTypes": "Description",
+      "question": "2. Describe a healthy person you know of. What makes that person healthy? Tell me everything that makes that person healthier. (1 phút) "
+    },
+    {
+      "row": 90,
+      "type": "Combo",
+      "topic": "HEALTH ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "3. Have you ever changed a habit or a certain lifestyle for your health? Maybe you started to work out or started to eat healthy. Tell me about that change you made. (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 91,
+      "type": "Combo",
+      "topic": "HEALTH ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "4. Talk about one thing that you did for your health in detail. What kind of impact did it have on your health? Tell me about the effect that had on your health. (1 phút) "
+    },
+    {
+      "row": 92,
+      "type": "Combo",
+      "topic": "RESTAURANTS ",
+      "questionTypes": "Description",
+      "question": "1. I would like to know about restaurants in your country. What do typical restaurants look like? What kinds of food do they commonly offer? (1 phút) "
+    },
+    {
+      "row": 93,
+      "type": "Combo",
+      "topic": "RESTAURANTS ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "2. Tell me about a restaurant you ate recently. What kind of restaurant was it? What was their menu and what did you eat? Who were you with? Did you like how the food tasted? (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 94,
+      "type": "Combo",
+      "topic": "RESTAURANTS ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "3. Talk about the last time you used a take-out or a delivery food service. Where was it and what did you get? What do you remember about that experience? (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 95,
+      "type": "Combo",
+      "topic": "RESTAURANTS ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "4. Talk about a time when you prepared for a special occasion using a take-out or a delivery service. What kinds of food did you get from the restaurant? Tell me about that experience with lots of details. (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 96,
+      "type": "Combo",
+      "topic": "COFFEE SHOPS ",
+      "questionTypes": "Description",
+      "question": "1. You indicated in the survey that you go to coffee shops. Tell me about the cafes or coffee houses in your community. (1 phút) "
+    },
+    {
+      "row": 97,
+      "type": "Combo",
+      "topic": "COFFEE SHOPS ",
+      "questionTypes": "Routine",
+      "question": "2. What do you normally do when you go to coffee shops? Are there meetings or gatherings there? Tell me what you like to do. (1 phút) "
+    },
+    {
+      "row": 98,
+      "type": "Combo",
+      "topic": "COFFEE SHOPS ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "3. Tell me about a memorable incident that happened at a coffee shop. What happened? Who was involved? Tell me everything about that incident from beginning to end. (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 99,
+      "type": "Combo",
+      "topic": "COFFEE SHOPS ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "4. Talk about the first coffee shop you went to. What was special about that place? What do you remember the most? (1 phút) "
+    },
+    {
+      "row": 100,
+      "type": "Combo",
+      "topic": "BANKS ",
+      "questionTypes": "Description",
+      "question": "1. Tell me about the banks in your country. What do they typically look like? Where are they usually located? (1 phút) "
+    },
+    {
+      "row": 101,
+      "type": "Combo",
+      "topic": "BANKS ",
+      "questionTypes": "Routine",
+      "question": "2. Tell me about what goes on when you visit the bank. What do you do from the moment you walk in until you walk out? (1 phút) "
+    },
+    {
+      "row": 102,
+      "type": "Combo",
+      "topic": "BANKS ",
+      "questionTypes": "Comparison",
+      "question": "3. Banks have definitely changed over time. Tell me about a bank you remember from your childhood. What did the bank look like? How was it different from banks today? (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 103,
+      "type": "Combo",
+      "topic": "BANKS ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "4. Sometimes, problems can occur when you are at the bank. Tell me about a problem you had that involved your bank. Maybe the bank was closed or perhaps the bank might have made some kind of mistake. Tell me how you dealt with that problem. (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 104,
+      "type": "Combo",
+      "topic": "APPOINTMENT ",
+      "questionTypes": "Description",
+      "question": "1. What kinds of appointments do you make in your life? Where do you go to make your appointments (1 phút) "
+    },
+    {
+      "row": 105,
+      "type": "Combo",
+      "topic": "APPOINTMENT ",
+      "questionTypes": "Routine",
+      "question": "2. What kinds of things do you do when you make appointments? Tell me what you exactly do when you make these appointments. (1 phút) "
+    },
+    {
+      "row": 106,
+      "type": "Combo",
+      "topic": "APPOINTMENT ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "3. Talk about an appointment you made as a child. What was the appointment for? Was it for a doctor, a dentist or a new school? What did you do and what happened when you got to your appointment? (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 107,
+      "type": "Combo",
+      "topic": "APPOINTMENT ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "4. Unexpected things can happen when you make an appointment.Talk about a memorable incident regarding an appointment. What exactly happened and how did you deal with the situation? (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 108,
+      "type": "Combo",
+      "topic": "HAIR SALON ",
+      "questionTypes": "Description",
+      "question": "1. Please talk about the hair salon or barbershop you usually go to. Where is it located? What does it look like? What does it have? Please explain in detail. (1 phút) "
+    },
+    {
+      "row": 109,
+      "type": "Combo",
+      "topic": "HAIR SALON ",
+      "questionTypes": "Routine",
+      "question": "2. What do you usually do when you go to a hair salon? Please talk about the things you normally do there. (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 110,
+      "type": "Combo",
+      "topic": "HAIR SALON ",
+      "questionTypes": "Comparison",
+      "question": "3. What was your hairstyle like when you were young? How is it different from now? (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 111,
+      "type": "Combo",
+      "topic": "HAIR SALON ",
+      "questionTypes": "Description",
+      "question": "4. Please talk about hair salons in your country. Where are they usually located? What do they look like?"
+    },
+    {
+      "row": 112,
+      "type": "Combo",
+      "topic": "WORK ",
+      "questionTypes": "Description",
+      "question": "1. You indicated that you work. I would like to know about your company. What kind of company is it? When was it founded? Where is it located? What products or services does it offer? (1m)"
+    },
+    {
+      "row": 113,
+      "type": "Combo",
+      "topic": "WORK ",
+      "questionTypes": "Routine",
+      "question": "2. Tell me about your daily routine at work. What kind of work do you engage in on a normal workday? What do you typically do as soon as you arrive at the office? Tell me everything about your day at work? (1m30s)"
+    },
+    {
+      "row": 114,
+      "type": "Combo",
+      "topic": "WORK ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "3. Now, tell me about a project you did at work last week. What kind of project was it? How did it go? What did you have to do for the project? Did you have any meetings to attend for the project? (1m30s)"
+    },
+    {
+      "row": 115,
+      "type": "Combo",
+      "topic": "WORK ",
+      "questionTypes": "Description",
+      "question": "4. Describe your work environment. (1m)"
+    },
+    {
+      "row": 116,
+      "type": "Combo",
+      "topic": "WORK ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "5. Talk about a time when you had some problems at work. What was the problem and how did you solve the situation? (1m30)"
+    },
+    {
+      "row": 117,
+      "type": "Combo",
+      "topic": "CELEBRITIES/FAMOUS PEOPLE ",
+      "questionTypes": "Description",
+      "question": "1. Who is your favorite celebrity or famous person? Please describe him or her in detail."
+    },
+    {
+      "row": 118,
+      "type": "Combo",
+      "topic": "CELEBRITIES/FAMOUS PEOPLE ",
+      "questionTypes": "Description",
+      "question": "2. What does that celebrity look like? What is his or her personality like? What is he or she good at? Why do you like that person?"
+    },
+    {
+      "row": 119,
+      "type": "Combo",
+      "topic": "CELEBRITIES/FAMOUS PEOPLE ",
+      "questionTypes": "Comparison",
+      "question": "3. Please talk about a famous person you liked when you were young. How do you feel about that person now? What differences are there?"
+    },
+    {
+      "row": 120,
+      "type": "Combo",
+      "topic": "CELEBRITIES/FAMOUS PEOPLE ",
+      "questionTypes": "Preference",
+      "question": "4. Please talk about a famous person you like now. In which field does he or she work? Please explain in detail why you like that person."
+    },
+    {
+      "row": 121,
+      "type": "Combo",
+      "topic": "CELEBRITIES/FAMOUS PEOPLE ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "5. Please talk about an experience when you actually met a celebrity. What was special about that meeting? What did you do when you met your idol?"
+    },
+    {
+      "row": 122,
+      "type": "Combo",
+      "topic": "CELEBRITIES/FAMOUS PEOPLE ",
+      "questionTypes": "Comparison",
+      "question": "6. How are celebrities in the past different from celebrities nowadays? How has the way people think about celebrities changed compared to before? What do you think about the influence of celebrities on teenagers or society today?"
+    },
+    {
+      "row": 123,
+      "type": "Combo",
+      "topic": "Policeman",
+      "questionTypes": "Description",
+      "question": "1. Describe the policeman in your country? What do they look like? How are their uniform and vehicle?"
+    },
+    {
+      "row": 124,
+      "type": "Combo",
+      "topic": "Policeman",
+      "questionTypes": "Routine",
+      "question": "2. What do the policeman do for the daily routine?"
+    },
+    {
+      "row": 125,
+      "type": "Combo",
+      "topic": "Policeman",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "3. Talk about an memorable experience that you encounter with the policeman?"
+    },
+    {
+      "row": 126,
+      "type": "Combo",
+      "topic": "Policeman",
+      "questionTypes": "Comparison",
+      "question": "4. What are the most different changes of the policeman 10 years ago and now?"
+    },
+    {
+      "row": 127,
+      "type": "Combo",
+      "topic": "Doctor",
+      "questionTypes": "Description",
+      "question": "1. Describe the doctors in your country? What do the doctors do for the daily routine?"
+    },
+    {
+      "row": 128,
+      "type": "Combo",
+      "topic": "Doctor",
+      "questionTypes": "Description",
+      "question": "2. Describe the the hopitals in your country? How many types, its functions and differences?"
+    },
+    {
+      "row": 129,
+      "type": "Combo",
+      "topic": "Doctor",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "3. Talk about the last time you visitted the doctor? When, Where, with Whom? How??"
+    },
+    {
+      "row": 130,
+      "type": "Combo",
+      "topic": "Doctor",
+      "questionTypes": "Comparison",
+      "question": "4. What are the most different changes of the hospitals 10 years ago and now?"
+    },
+    {
+      "row": 131,
+      "type": "Combo",
+      "topic": "Doctor",
+      "questionTypes": "Preference",
+      "question": "5. Do you think it’s better to go to a big hospital or a small clinic? Why?"
+    },
+    {
+      "row": 132,
+      "type": "Combo",
+      "topic": "RECYCLING ",
+      "questionTypes": "Description",
+      "question": "1. Recycling is a common practice in many places. Tell me about all the different kinds of items that you recycle (1 phút) "
+    },
+    {
+      "row": 133,
+      "type": "Combo",
+      "topic": "RECYCLING ",
+      "questionTypes": "Description",
+      "question": "2. Describe the way people recycle in your country. How do people normally recycle things and how are those items actually recycled? (1 phút) (Tương tự câu 1) "
+    },
+    {
+      "row": 134,
+      "type": "Combo",
+      "topic": "RECYCLING ",
+      "questionTypes": "Routine",
+      "question": "3. Tell me about the process you follow when recycling. What you do first, what comes next and how do you finish it. (1 phút) "
+    },
+    {
+      "row": 135,
+      "type": "Combo",
+      "topic": "RECYCLING ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "4. Could you tell me a story or an experience related to recycling? There might have been an issue or a friend disagreed with how you recycled something. Describe the entire situation in detail (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 136,
+      "type": "Combo",
+      "topic": "RECYCLING ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "5. Tell me what recycling was like when you were a child. Was there a particular place to which you took out the recyclables? Describe what it was like and what you did in detail (1 phút 30s - 2 phút) "
+    },
+    {
+      "row": 137,
+      "type": "Combo",
+      "topic": "RECYCLING ",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "6. Problems sometimes occur while recycling. Perhaps, the pick-up service did not come as planned. Or, the items were too big for the containers. Tell me about a memorable experience related to recycling (1 phút 30s - 2 phút) (Tương tự câu 4) "
+    },
+    {
+      "row": 138,
+      "type": "Combo",
+      "topic": "Environtment",
+      "questionTypes": "Khác",
+      "question": "1. What are some things individuals can do in their daily lives to protect the environment?"
+    },
+    {
+      "row": 139,
+      "type": "Combo",
+      "topic": "Environtment",
+      "questionTypes": "Khác",
+      "question": "2. Do you think people in your country are aware of environmental issues?"
+    },
+    {
+      "row": 140,
+      "type": "Combo",
+      "topic": "Environtment",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "3. Please talk about an experience when you participated in an environmental protection activity."
+    },
+    {
+      "row": 141,
+      "type": "Combo",
+      "topic": "Environtment",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "4. How did you first become interested in environmental protection?"
+    },
+    {
+      "row": 142,
+      "type": "Combo",
+      "topic": "Environtment",
+      "questionTypes": "Khác",
+      "question": "5.  What do you think is the most important environmental issue today? What is your opinion on environmental problems? What do you think about protecting the environment?"
+    },
+    {
+      "row": 143,
+      "type": "Combo",
+      "topic": "Environtment",
+      "questionTypes": "Khác",
+      "question": "6. I would like to know about a recent environmental issue that has been discussed. What topic did people talk about the most? And why is it important in society?"
+    },
+    {
+      "row": 144,
+      "type": "Combo",
+      "topic": "Environtment",
+      "questionTypes": "Khác",
+      "question": "7. Clean water and air are essential for everyone. However, in many areas, they are still lacking due to environmental pollution. Please share your opinion on this issue."
+    },
+    {
+      "row": 145,
+      "type": "Combo",
+      "topic": "Environtment",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "8. Many people participate in volunteer programs to improve the local environment. Have you ever taken part in such a program? If so, what did you do? Also, why did you decide to participate?"
+    },
+    {
+      "row": 146,
+      "type": "Combo",
+      "topic": "Fashion",
+      "questionTypes": "Description",
+      "question": "1. What kinds of clothes do people in your country typically wear? Are there different clothes for work and for play?"
+    },
+    {
+      "row": 147,
+      "type": "Combo",
+      "topic": "Fashion",
+      "questionTypes": "Preference",
+      "question": "2. What kinds of clothes do you like to wear personally? What kind of fashion style do you like? What are you wearing today?"
+    },
+    {
+      "row": 148,
+      "type": "Combo",
+      "topic": "Fashion",
+      "questionTypes": "Comparison",
+      "question": "3.  Fashion styles are always changing. Tell me about the kinds of clothes that were popular when you were younger. How were they different from what is popular now?"
+    },
+    {
+      "row": 149,
+      "type": "Combo",
+      "topic": "Fashion",
+      "questionTypes": "Routine",
+      "question": "4. Where do you usually buy new clothes? Do you buy them online or go to a store or supermarket in person?"
+    },
+    {
+      "row": 150,
+      "type": "Combo",
+      "topic": "ID Card",
+      "questionTypes": "Description",
+      "question": "1. Please describe your ID card. What does it look like?"
+    },
+    {
+      "row": 151,
+      "type": "Combo",
+      "topic": "ID Card",
+      "questionTypes": "Description",
+      "question": "2. Could you explain the process of getting an ID card in your country? Please describe the entire process in as much detail as possible."
+    },
+    {
+      "row": 152,
+      "type": "Combo",
+      "topic": "ID Card",
+      "questionTypes": "Past Experience: First time/ Last time & Memorable Experience",
+      "question": "3. Please talk about the first ID card you received. What do you remember about it? How did you get it?"
+    },
+    {
+      "row": 153,
+      "type": "Combo",
+      "topic": "ID Card",
+      "questionTypes": "Routine",
+      "question": "4. What types of cards do you usually use in your daily life? Please list the kinds of cards you are currently using."
+    },
+    {
+      "row": 154,
+      "type": "Role Play",
+      "topic": "PHONES ",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. You have received the new phone but the features are not what you expected. You would like to return it to get a new phone. Call the store, explain the situation and make arrangements to get a new product."
+    },
+    {
+      "row": 155,
+      "type": "Role Play",
+      "topic": "CONCERTS",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. On the day of the performance, you are very sick. Call your friend and explain the situation and offer two different options to resolve this situation."
+    },
+    {
+      "row": 156,
+      "type": "Role Play",
+      "topic": "MOVIES ",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. When you and your friend arrive at the theater, you discover that they've sold the wrong tickets to you. Explain the situation to the ticket seller at the booth. Offer two or three alternatives to solve the problem."
+    },
+    {
+      "row": 157,
+      "type": "Role Play",
+      "topic": "Fashion",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. The clothes you have ordered have arrived, but one of the shirts has a problem. Call the clothing store and explain the problem. Give two to three alternatives to solve the problem."
+    },
+    {
+      "row": 158,
+      "type": "Role Play",
+      "topic": "SHOPPING",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. When you get home with the item you bought, you realize that the item is damaged. Call the store and explain the situation. Give alternatives to resolve the problem."
+    },
+    {
+      "row": 159,
+      "type": "Role Play",
+      "topic": "MOVIES ",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. You left [đoạn chưa đọc rõ] in the theater. Call the cinema and explain the situation. Ask them [đoạn chưa đọc rõ] how you can get your missing item."
+    },
+    {
+      "row": 160,
+      "type": "Role Play",
+      "topic": "SHOPPING",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. You have left your wallet behind at the store. Call the store and explain the situation. Give several alternatives to resolve the problem."
+    },
+    {
+      "row": 161,
+      "type": "Role Play",
+      "topic": "SHOPPING",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. You have accidentally left your groceries at the store. Make a phone call and explain the situation. Give two or three solutions."
+    },
+    {
+      "row": 162,
+      "type": "Role Play",
+      "topic": "TRAVEL",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. You got a phone call from a travel agency. [Đoạn giữa chưa đọc rõ.] It is not available now. Call your friend, explain the situation and give two or three alternatives."
+    },
+    {
+      "row": 163,
+      "type": "Role Play",
+      "topic": "TRAVEL",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. You have booked a non-refundable plane ticket. However, something has happened that prevents you from going. Call the travel agent, explain what has happened, and offer two or three alternatives to resolve the problem."
+    },
+    {
+      "row": 164,
+      "type": "Role Play",
+      "topic": "TRAVEL",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. When you arrived at the airport, you were told that your flight is canceled and other flights are completely booked. Call your travel agency, explain the situation, and make two or three suggestions to resolve the situation."
+    },
+    {
+      "row": 165,
+      "type": "Role Play",
+      "topic": "TRANSPORTATION ",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. When you get to the train station, you miss your train and will be late to meet your friend. Call your friend, explain your situation and offer some alternatives."
+    },
+    {
+      "row": 166,
+      "type": "Role Play",
+      "topic": "TRAVEL",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. You cannot go on the trip because of some reason. Call your friend and explain the situation. Give two to three alternatives."
+    },
+    {
+      "row": 167,
+      "type": "Role Play",
+      "topic": "HOTEL",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. You have learned that there are no rooms available in the hotel. Call your travel companions. Let them know about the situation. Leave a message to describe the situation and propose alternative solutions to the problem."
+    },
+    {
+      "row": 168,
+      "type": "Role Play",
+      "topic": "TRANSPORTATION ",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. You left your bag in the taxi that brought you back to the hotel. Call the taxi company and explain what happened. Ask them how you can get it back."
+    },
+    {
+      "row": 169,
+      "type": "Role Play",
+      "topic": "HOTEL",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. When you get to your hotel room, it is very small and not clean at all. Call the front desk and describe what you have found in detail. Then make some suggestions as to how you can resolve the situation."
+    },
+    {
+      "row": 170,
+      "type": "Role Play",
+      "topic": "Fashion",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. The clothes that you have brought with you on your vacation are not suitable for the weather. Call a clothing store and explain the situation. Ask two or three questions about the kinds of clothes they have on sale."
+    },
+    {
+      "row": 171,
+      "type": "Role Play",
+      "topic": "COFFEE SHOPS ",
+      "questionTypes": "Giving Solutions",
+      "question": "You placed an order for a delivery from a local cafe. When the order arrives, you realize that it is not the right order. Call the cafe and explain what happened and suggest two or three possible solutions to the problem."
+    },
+    {
+      "row": 172,
+      "type": "Role Play",
+      "topic": "RESTAURANTS ",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. You have ordered lunch for a lunch meeting at your office. However, the delivery person brought you someone else's lunch box. Call the manager of the restaurant, explain the situation, and give two to three solutions to the problem."
+    },
+    {
+      "row": 173,
+      "type": "Role Play",
+      "topic": "BAR",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. You are supposed to meet your friend at the bar tonight, but you are not feeling well. Call your friend, explain the situation, and make two or three suggestions to go to a bar another time."
+    },
+    {
+      "row": 174,
+      "type": "Role Play",
+      "topic": "GATHERINGS ",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. You have a test coming up tomorrow and cannot make it to the birthday party. Call your friend, explain the situation, and give two to three alternatives regarding the situation."
+    },
+    {
+      "row": 175,
+      "type": "Role Play",
+      "topic": "BAR",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. You want to pay for the drinks at a bar, but you find out that you DON'T have your wallet with you. Explain your situation to the staff and give several alternatives to solve the problem."
+    },
+    {
+      "row": 176,
+      "type": "Role Play",
+      "topic": "INTERNET ",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. You have tried to log on to the website, but there is something wrong with your web browser. Call the Internet help desk and ask for help. Explain why you need to get help as soon as possible."
+    },
+    {
+      "row": 177,
+      "type": "Role Play",
+      "topic": "INTERNET ",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. You have tried to check out the website, but it is not available. Call your friend, explain the situation and make some suggestions to solve the problem."
+    },
+    {
+      "row": 178,
+      "type": "Role Play",
+      "topic": "WORK ",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. There is an emergency and you cannot make it to the interview. Call the company and explain the situation. Give some alternatives to make arrangements for a schedule change."
+    },
+    {
+      "row": 179,
+      "type": "Role Play",
+      "topic": "GYM/FITNESS",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. There is an emergency and you cannot make it to the session with your personal trainer. Call your trainer and explain the situation. Give some alternatives to make arrangements for a schedule change."
+    },
+    {
+      "row": 180,
+      "type": "Role Play",
+      "topic": "RESTAURANTS ",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. You have left your credit card at the restaurant where you had dinner. Call the restaurant and explain what happened. Describe your card and make suggestions to get the card back."
+    },
+    {
+      "row": 181,
+      "type": "Role Play",
+      "topic": "BANKS ",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. You just got your credit card, but found out that there is something wrong with it. Call the bank, explain the situation and solve the problem."
+    },
+    {
+      "row": 182,
+      "type": "Role Play",
+      "topic": "APPOINTMENT ",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. Something has come up that prevents you from going to see the doctor. Call the doctor's office and explain the situation. Give two to three alternatives to make a new appointment with the doctor."
+    },
+    {
+      "row": 183,
+      "type": "Role Play",
+      "topic": "FURNITURE ",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. When you receive the furniture at home, there is a serious problem with it. Call the store, explain the situation, and offer two to three alternatives to solve the problem."
+    },
+    {
+      "row": 184,
+      "type": "Role Play",
+      "topic": "HOUSING ",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. You have moved in to the new house but found out that one of the windows in your apartment is broken. Call the repair shop and explain why you have to get a new window as soon as possible."
+    },
+    {
+      "row": 185,
+      "type": "Role Play",
+      "topic": "HOUSING ",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. When you arrive at your relative's house, the door is locked and the key is not where it is supposed to be. Call your relative's work and leave a message explaining the situation. Give two or three options to resolve the problem."
+    },
+    {
+      "row": 186,
+      "type": "Role Play",
+      "topic": "RECYCLING ",
+      "questionTypes": "Giving Solutions",
+      "question": "A new resident from abroad has just moved in. However, he is throwing away garbage in the wrong place. Other residents are very upset about that. Go to the new resident, explain the situation and tell him in detail about the recycling policy."
+    },
+    {
+      "row": 187,
+      "type": "Role Play",
+      "topic": "RECYCLING ",
+      "questionTypes": "Giving Solutions",
+      "question": "Tell me what recycling was like when you were a child. Was there a particular place you took out the recyclables to? How was recycling back then different from what you are doing now?"
+    },
+    {
+      "row": 188,
+      "type": "Role Play",
+      "topic": "MUSIC ",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. You have borrowed your friend's MP3 Player but (accidently) lost it. Call your friend and explain how you lost it and what its current condition is. And then, give two or three alternatives in order to get another working MP3 Player for your friend."
+    },
+    {
+      "row": 189,
+      "type": "Role Play",
+      "topic": "SHOPPING",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. You paid for the shoes that you purchased, but later the shoeshop said that the shoe was no longer in stock. Call your friend and explain the situation. Give two or three alternatives to your friends."
+    },
+    {
+      "row": 190,
+      "type": "Role Play",
+      "topic": "BEACH ",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. On the day of your beach trip, the weather is terrible. Call your friend and explain the situation. And then, offer several suggestions as to when you can make your trip in near future."
+    },
+    {
+      "row": 191,
+      "type": "Role Play",
+      "topic": "PARKS ",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. You are supposed to pick your friend up in an hour to go to the park together. However, you have a problem and cannot go to the park. Call your friend and explain the situation. Give two or three alternatives about what to do."
+    },
+    {
+      "row": 192,
+      "type": "Role Play",
+      "topic": "PARKS ",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there is a problem I need you to resolve. You just learned on the news that the park you are planning to visit will be closed this weekend. Call your friend, explain the situation, and offer two or three alternatives to the situation."
+    },
+    {
+      "row": 193,
+      "type": "Role Play",
+      "topic": "ID Card",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there's a problem that needs to be handled. You went to the ID card issuance office, but it was closed. Please call the office and leave a message explaining your current situation and suggest ways to get your ID issued as soon as possible."
+    },
+    {
+      "row": 194,
+      "type": "Role Play",
+      "topic": "HAIR SALON ",
+      "questionTypes": "Giving Solutions",
+      "question": "I'm sorry, but there's an issue with the hairdresser. You got a haircut, but something seems wrong with it and you don't like it. Explain the problem to the hairdresser and suggest a solution."
+    },
+    {
+      "row": 195,
+      "type": "Role Play",
+      "topic": "COFFEE SHOPS ",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You are at a coffee shop. Call a friend and ask three or four questions about ordering coffee or meeting up there."
+    },
+    {
+      "row": 196,
+      "type": "Role Play",
+      "topic": "RESTAURANTS ",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You want to make a reservation at a restaurant. Call the restaurant and ask three or four questions about the reservation."
+    },
+    {
+      "row": 197,
+      "type": "Role Play",
+      "topic": "BAR",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You want to go to a bar with your friend. Call your friend and ask three or four questions about going to the bar together."
+    },
+    {
+      "row": 198,
+      "type": "Role Play",
+      "topic": "GATHERINGS ",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You are planning a birthday party for a friend. Call another friend and ask three or four questions to plan the party."
+    },
+    {
+      "row": 199,
+      "type": "Role Play",
+      "topic": "INTERNET ",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. Your friend has found a cool website. Call your friend and ask three or four questions about the website he or she has found."
+    },
+    {
+      "row": 200,
+      "type": "Role Play",
+      "topic": "MOVIES ",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You want to buy tickets for a movie. Call the theater and ask three or four questions about the movie schedule and tickets."
+    },
+    {
+      "row": 201,
+      "type": "Role Play",
+      "topic": "TRAVEL",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You need to rent a car for a trip. Call the rental company and ask three or four questions about renting a car."
+    },
+    {
+      "row": 202,
+      "type": "Role Play",
+      "topic": "HOTEL",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You want to reserve a room at a hotel. Call the hotel and ask three or four questions regarding your stay."
+    },
+    {
+      "row": 203,
+      "type": "Role Play",
+      "topic": "EDUCATION",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You want to take a language course. Call the language school and ask three or four questions about their classes."
+    },
+    {
+      "row": 204,
+      "type": "Role Play",
+      "topic": "APPOINTMENT ",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You need to see a dentist. Call the dental clinic and ask three or four questions to make an appointment."
+    },
+    {
+      "row": 205,
+      "type": "Role Play",
+      "topic": "TRAVEL",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You are planning a trip by plane. Call the airline office and ask three or four questions about flight schedules and tickets."
+    },
+    {
+      "row": 206,
+      "type": "Role Play",
+      "topic": "TECHNOLOGY ",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You want to buy a laptop. Call an electronics store and ask three or four questions about the laptop models available."
+    },
+    {
+      "row": 207,
+      "type": "Role Play",
+      "topic": "Fashion",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You need to rent a suit or dress for an event. Call a rental shop and ask three or four questions about their service."
+    },
+    {
+      "row": 208,
+      "type": "Role Play",
+      "topic": "PICNIC",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You and your friends are going on a picnic. Call a friend and ask three or four questions about the preparations."
+    },
+    {
+      "row": 209,
+      "type": "Role Play",
+      "topic": "GYM/FITNESS",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You want to join a local gym. Call the fitness center and ask three or four questions about membership fees and facilities."
+    },
+    {
+      "row": 210,
+      "type": "Role Play",
+      "topic": "TRANSPORTATION ",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. Your car needs repair. Call the auto repair shop and ask three or four questions about their service and cost."
+    },
+    {
+      "row": 211,
+      "type": "Role Play",
+      "topic": "SHOPPING",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You are planning to shop for groceries. Call a store clerk or a friend and ask three or four questions about product availability."
+    },
+    {
+      "row": 212,
+      "type": "Role Play",
+      "topic": "MUSEUM",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You want to visit an art gallery or museum. Call the gallery and ask three or four questions about opening hours and exhibitions."
+    },
+    {
+      "row": 213,
+      "type": "Role Play",
+      "topic": "SPORTS",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You want to join a tennis or sports club. Call the club office and ask three or four questions about how to join."
+    },
+    {
+      "row": 214,
+      "type": "Role Play",
+      "topic": "CONCERTS",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You want to attend a concert. Call the ticket office and ask three or four questions about ticket prices and availability."
+    },
+    {
+      "row": 215,
+      "type": "Role Play",
+      "topic": "DRY CLEANING",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You want to use a dry cleaning service. Call the shop and ask three or four questions about their rates and processing time."
+    },
+    {
+      "row": 216,
+      "type": "Role Play",
+      "topic": "SHOPPING",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You bought an item that you want to return or exchange. Call the store and ask three or four questions about their return policy."
+    },
+    {
+      "row": 217,
+      "type": "Role Play",
+      "topic": "PETS",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You need someone to care for your pet while you are away. Call a pet care center and ask three or four questions."
+    },
+    {
+      "row": 218,
+      "type": "Role Play",
+      "topic": "INTERNET ",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. Your friend has found a cool website. Call your friend and ask three or four questions about the website he or she has found."
+    },
+    {
+      "row": 219,
+      "type": "Role Play",
+      "topic": "WORK ",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You have an interview at a company. Call the company and ask three or four questions about the company."
+    },
+    {
+      "row": 220,
+      "type": "Role Play",
+      "topic": "GYM/FITNESS",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You want to enroll for a class at a fitness center. Call the fitness center and ask questions about their programs."
+    },
+    {
+      "row": 221,
+      "type": "Role Play",
+      "topic": "BANKS ",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You need to open a new bank account. Go to the bank and ask the bank representative three or four questions to learn everything about you need to do to open an account."
+    },
+    {
+      "row": 222,
+      "type": "Role Play",
+      "topic": "BANKS ",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You need to open a new bank account. Call the bank and ask the teller three to four questions about opening a new account."
+    },
+    {
+      "row": 223,
+      "type": "Role Play",
+      "topic": "APPOINTMENT ",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You would like to make an appointment to see the doctor. Call the doctor's office and ask three or four questions about things you need to know. And then set a time to go see the doctor."
+    },
+    {
+      "row": 224,
+      "type": "Role Play",
+      "topic": "FURNITURE ",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You are at a store and you see a piece of furniture that you like. Go to the clerk and ask three or four questions about the furniture you want to buy."
+    },
+    {
+      "row": 225,
+      "type": "Role Play",
+      "topic": "HOUSING ",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You would like to find a house to live in. Call a management office and ask three or four questions about getting a house to live in."
+    },
+    {
+      "row": 226,
+      "type": "Role Play",
+      "topic": "HOUSING ",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. Someone in your family is going on a vacation and you have agreed to take care of his or her responsibilities at home. Call your relative and ask three or four questions to get all the information you need."
+    },
+    {
+      "row": 227,
+      "type": "Role Play",
+      "topic": "RECYCLING ",
+      "questionTypes": "Asking questions",
+      "question": "Suppose that you have moved into a new building. Call the manager of the building and ask three or four questions about recycling."
+    },
+    {
+      "row": 228,
+      "type": "Role Play",
+      "topic": "RECYCLING ",
+      "questionTypes": "Asking questions",
+      "question": "Suppose you just move to a big apartment building. Call the person at the front desk and ask three to four questions about the building's recycling policy."
+    },
+    {
+      "row": 229,
+      "type": "Role Play",
+      "topic": "MUSIC ",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You would like to buy an MP3 player. Call your friend and ask about the MP3 player he or she is using. Ask three or four questions that will help you decide whether you want to buy the product your friend is using."
+    },
+    {
+      "row": 230,
+      "type": "Role Play",
+      "topic": "TRANSPORTATION ",
+      "questionTypes": "Asking questions",
+      "question": "I like to give you a situation and ask you to act it out. You want to borrow a bike from your friend to go to a shopping mall. Call your friend and ask three or four questions as to whether you can borrow the bike."
+    },
+    {
+      "row": 231,
+      "type": "Role Play",
+      "topic": "BEACH ",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. You want to invite your friend to the beach. Call your friend and ask three to four questions regarding the trip you are planning."
+    },
+    {
+      "row": 232,
+      "type": "Role Play",
+      "topic": "PARKS ",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. A friend wants to go to the park with you this weekend. Call your friend and ask three or four questions to find out all you need to know."
+    },
+    {
+      "row": 233,
+      "type": "Role Play",
+      "topic": "PARKS ",
+      "questionTypes": "Asking questions",
+      "question": "I'd like to give you a situation and ask you to act it out. A friend wants to go to the park with you this weekend. Call your friend and ask three or four questions to find out all you need to know."
+    },
+    {
+      "row": 234,
+      "type": "Role Play",
+      "topic": "ID Card",
+      "questionTypes": "Asking questions",
+      "question": "You need a new ID card at your workplace or school. Call the office and ask three to four questions about how you can get a new ID card."
+    },
+    {
+      "row": 235,
+      "type": "Role Play",
+      "topic": "HAIR SALON ",
+      "questionTypes": "Asking questions",
+      "question": "You are planning to get a haircut at a new salon. Call the salon and ask three to four questions about the services they offer."
+    },
+    {
+      "row": 236,
+      "type": "Role Play",
+      "topic": "TECHNOLOGY ",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Have you ever bought a piece of technology which was not what you wanted or different from what you had expected? Was the feature not what you wanted or did it just not work properly? Tell me about a time when you bought some new technology."
+    },
+    {
+      "row": 237,
+      "type": "Role Play",
+      "topic": "CONCERTS",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Have you ever bought concert tickets or made plans for a trip, or made plans for other things, but had to cancel because you could not make it? When was it? What happened? Tell me everything that you did to resolve it."
+    },
+    {
+      "row": 238,
+      "type": "Role Play",
+      "topic": "CONCERTS",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Have you ever bought concert tickets or made plans for a trip, or made plans for other things, but had to cancel because you could not make it? When was it? What happened? Tell me everything that you did to resolve it."
+    },
+    {
+      "row": 239,
+      "type": "Role Play",
+      "topic": "SHOPPING",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Have you ever been unhappy with something that you bought or some service you received? What was the problem? How did you deal with the situation? Tell me everything in detail."
+    },
+    {
+      "row": 240,
+      "type": "Role Play",
+      "topic": "SHOPPING",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Have you ever bought something that did not work or was damaged? Explain what the item was, what was wrong and what you did to resolve the situation."
+    },
+    {
+      "row": 241,
+      "type": "Role Play",
+      "topic": "SHOPPING",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. What was a memorable shopping incident you had? You might have gotten something as a gift for someone. What did you get? Who did you go with? Tell me about that shopping experience in detail."
+    },
+    {
+      "row": 242,
+      "type": "Role Play",
+      "topic": "SHOPPING",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Have you ever left something at a restaurant or at a store? It could be your wallet, your cell phone or anything that was important. Give me all the details."
+    },
+    {
+      "row": 243,
+      "type": "Role Play",
+      "topic": "SHOPPING",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Talk about the food store you go to. How did you first go there? What was special about that place?"
+    },
+    {
+      "row": 244,
+      "type": "Role Play",
+      "topic": "TRAVEL",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. You may have had problems while you were planning a trip. What was the problem and how did you deal with the situation?"
+    },
+    {
+      "row": 245,
+      "type": "Role Play",
+      "topic": "TRAVEL",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. There are times when something out of the ordinary happens while traveling. I wonder if you have ever experienced anything surprising, unexpected or unusual during a trip. Tell me the story of that experience in detail."
+    },
+    {
+      "row": 246,
+      "type": "Role Play",
+      "topic": "TRAVEL",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Have you ever had to deal with problems caused by canceled flights? Describe that experience in detail. Tell me when and where this took place and what exactly happened. Talk about that story from beginning to end."
+    },
+    {
+      "row": 247,
+      "type": "Role Play",
+      "topic": "TRAVEL",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Have you ever traveled somewhere but missed a bus, a train or a plane? Tell me about an experience you have had when you had difficulty getting to your destination. Start by telling me where you were going and why that happened. Then, tell me what you had to do to finally get to your destination."
+    },
+    {
+      "row": 248,
+      "type": "Role Play",
+      "topic": "GEOGRAPHY ",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Have you ever been on a trip to another country? How is the geography there different from your country's?"
+    },
+    {
+      "row": 249,
+      "type": "Role Play",
+      "topic": "TRAVEL",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Think about a time when your travel plans did not work out as expected. Tell me all about the circumstances, what you and the others did, and how the situation was finally resolved."
+    },
+    {
+      "row": 250,
+      "type": "Role Play",
+      "topic": "Khác",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Have you ever lost something somewhere or could not find something important? Tell me about when you lost or forgot something important."
+    },
+    {
+      "row": 251,
+      "type": "Role Play",
+      "topic": "HOTEL",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Sometimes, surprising or unexpected things can happen when you stay at a hotel. Tell me about a memorable experience you had while staying at a hotel."
+    },
+    {
+      "row": 252,
+      "type": "Role Play",
+      "topic": "WEATHER ",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Have you ever had any trouble due to unexpected weather? Tell me everything about what happened due to the unexpected weather."
+    },
+    {
+      "row": 253,
+      "type": "Role Play",
+      "topic": "SHOPPING",
+      "questionTypes": "Memory",
+      "question": "Have you ever been in a situation where you had ordered something in advance but when you arrived, it wasn't available? What did you order? Why wasn't it ready? What happened in the end?"
+    },
+    {
+      "row": 254,
+      "type": "Role Play",
+      "topic": "RESTAURANTS ",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Talk about a recent time you went out to eat with your friends or family. Where did you go and who did you go with? What did you eat? Tell me everything about that experience."
+    },
+    {
+      "row": 255,
+      "type": "Role Play",
+      "topic": "BAR",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. We all remember specific bar or pub visits. Tell me all about the bar visit that was particularly memorable. Who was there? What happened? Describe that evening in detail."
+    },
+    {
+      "row": 256,
+      "type": "Role Play",
+      "topic": "BAR",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Talk about a bar you like to go to. Why do you like to go to that bar? What is special about that place?"
+    },
+    {
+      "row": 257,
+      "type": "Role Play",
+      "topic": "BAR",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Talk about a memorable incident that happened at a bar. Why was that incident unforgettable? Give me all the details."
+    },
+    {
+      "row": 258,
+      "type": "Role Play",
+      "topic": "INTERNET ",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Have you ever had any trouble on the internet? Perhaps, you had difficulty using a website or you lost internet connection. What was the exact problem and how did you deal with the situation?"
+    },
+    {
+      "row": 259,
+      "type": "Role Play",
+      "topic": "INTERNET ",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. How did you use the internet to get a project done in the past? When was it? What was the project about? Give me all the details."
+    },
+    {
+      "row": 260,
+      "type": "Role Play",
+      "topic": "APPOINTMENT ",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Have you ever cancelled an appointment or a meeting for any reason? Why did you have to do that and how did you deal with the situation?"
+    },
+    {
+      "row": 261,
+      "type": "Role Play",
+      "topic": "HEALTH ",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Have you ever tried anything to become healthier? Tell me everything that you did to improve your health."
+    },
+    {
+      "row": 262,
+      "type": "Role Play",
+      "topic": "BANKS ",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Can you remember a time when you had problems with a bank account, a credit card, or an ATM card? Perhaps, you lost your card or the card would not work. Tell me about that experience you had in as much detail as you can."
+    },
+    {
+      "row": 263,
+      "type": "Role Play",
+      "topic": "BANKS ",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Have you ever had any problems with your bank card or had trouble while using banking machines or ATMs? Describe the problem you had in detail."
+    },
+    {
+      "row": 264,
+      "type": "Role Play",
+      "topic": "APPOINTMENT ",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Have you ever missed an important appointment or was late for it? What happened and what did you do? Give me all the details about that experience."
+    },
+    {
+      "row": 265,
+      "type": "Role Play",
+      "topic": "FURNITURE ",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Have you ever bought furniture but had a problem when you got it? What was the problem and how did you deal with the situation?"
+    },
+    {
+      "row": 266,
+      "type": "Role Play",
+      "topic": "HOUSING ",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Tell me about a time when you broke something at home. What exactly happened and how did you solve the problem? Give me all the details from beginning to end."
+    },
+    {
+      "row": 267,
+      "type": "Role Play",
+      "topic": "HOUSING ",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Have you ever been in a situation where you agreed to do something for friends or family members and then couldn't do it? Give me all the details about what you agreed to do, what happened, and how the situation resolved."
+    },
+    {
+      "row": 268,
+      "type": "Role Play",
+      "topic": "RECYCLING ",
+      "questionTypes": "Memory",
+      "question": "You often host large parties and take out most of the recycling and garbage the next day. However, other residents in your building are not happy about it, and one of them has come to complain to you. Explain the situation and offer some suggestions to resolve the problem."
+    },
+    {
+      "row": 269,
+      "type": "Role Play",
+      "topic": "RECYCLING ",
+      "questionTypes": "Memory",
+      "question": "Describe a specific time in which you had trouble with recycling. It may have been a situation where you moved to a new place and did not know the rules, or you put the materials in the wrong containers. Describe what happened from beginning to end."
+    },
+    {
+      "row": 270,
+      "type": "Role Play",
+      "topic": "TECHNOLOGY ",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Tell me about a time when a piece of equipment broke. What exactly happened and how did you fix the problem? Tell me everything about that experience."
+    },
+    {
+      "row": 271,
+      "type": "Role Play",
+      "topic": "TRANSPORTATION ",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Now, tell me about a time when you had a problem while using a bike or any other type of transportation. What happened and how did you deal with the problem?"
+    },
+    {
+      "row": 272,
+      "type": "Role Play",
+      "topic": "BEACH ",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Was there a time when you couldn't make to a trip to the beach because of the bad weather? What was the weather like and what was the alternative to the situation?"
+    },
+    {
+      "row": 273,
+      "type": "Role Play",
+      "topic": "PARKS ",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Tell me the story of one very memorable experience you had while visiting a park. Maybe something funny, unexpected, or wonderful happened. Start by giving me some background about when and where this took place. And then, tell me why it was so unforgettable or special."
+    },
+    {
+      "row": 274,
+      "type": "Role Play",
+      "topic": "PARKS ",
+      "questionTypes": "Memory",
+      "question": "That's the end of the situation. Tell me the story of one very memorable experience you had while visiting a park. Maybe something funny, unexpected, or wonderful happened. Start by giving me some background about when and where this took place. And then, tell me why it was so unforgettable or special."
+    },
+    {
+      "row": 275,
+      "type": "Role Play",
+      "topic": "ID Card",
+      "questionTypes": "Memory",
+      "question": "Please describe the last time you had to get or renew your ID card. Explain all the steps you went through to get or renew it."
+    },
+    {
+      "row": 276,
+      "type": "Role Play",
+      "topic": "HAIR SALON ",
+      "questionTypes": "Memory",
+      "question": "Please talk about a time when you had a problem while getting your hair done or cut. It can be your own experience or someone you know. What happened, and how was the problem resolved with the hairdresser?"
+    }
+  ]
+}

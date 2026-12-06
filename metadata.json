@@ -1,0 +1,6 @@
+{
+  "name": "OPIc Lab",
+  "description": "Nền tảng thi thử nói tiếng Anh OPIc toàn diện với chấm điểm & phiên âm AI Gemini thực tế, nhập ngân hàng câu hỏi Excel và báo cáo chẩn đoán 15 câu chuyên sâu.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
