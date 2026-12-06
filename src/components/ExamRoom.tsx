@@ -78,6 +78,7 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
   // Refs for race-safe cleanup & wall-clock deadlines
   const recorderRef = useRef<AudioRecorder | null>(null);
   const replayIntervalRef = useRef<ReturnType<typeof setInterval> | null>(null);
+  const questionHeardRef = useRef(false);
   const replayDeadlineRef = useRef<number>(0);
   const recordingIntervalRef = useRef<ReturnType<typeof setInterval> | null>(null);
   const recordingDeadlineRef = useRef<number>(0);
@@ -193,6 +194,8 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
   // Initialize each question automatically
   useEffect(() => {
     isCancelledRef.current = false;
+    questionHeardRef.current = false;
+    setEvaVoiceUnavailable(false);
     recordingStartedRef.current = false;
     stopLockRef.current = false;
     setErrorMessage('');
@@ -235,6 +238,8 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
   const playQuestionSpeech = (attemptNumber: 1 | 2) => {
     if (isCancelledRef.current || attemptNumber > 2) return;
 
+    questionHeardRef.current = false;
+    replayDeadlineRef.current = 0;
     setPlaysCount(attemptNumber);
     setIsPreparingSpeech(true);
     setIsPlayingSpeech(false);
@@ -263,6 +268,7 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
         setIsPreparingSpeech(false);
         setIsPlayingSpeech(false);
         setAutoplayBlocked(false);
+        questionHeardRef.current = true;
         if (attemptNumber === 1) {
           startReplayCountdown();
         } else {
@@ -274,8 +280,6 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
         setIsPreparingSpeech(false);
         setIsPlayingSpeech(false);
         setEvaVoiceUnavailable(true);
-        // Never use male/default fallback voice; keep exam moving into recording cleanly
-        startRecordingFlow();
       },
       {
         sessionKey: plan.id,
@@ -293,7 +297,6 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
       setIsPreparingSpeech(false);
       setIsPlayingSpeech(false);
       setEvaVoiceUnavailable(true);
-      startRecordingFlow();
     }
   };
 
@@ -347,7 +350,7 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
   };
 
   const startRecordingFlow = async () => {
-    if (isCancelledRef.current || recordingStartedRef.current) return;
+    if (isCancelledRef.current || recordingStartedRef.current || !questionHeardRef.current) return;
     if (answersRef.current[currentItem.qNumber]) return;
     recordingStartedRef.current = true;
     stopLockRef.current = false;
@@ -613,13 +616,7 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
                     <Volume2 className="w-4 h-4" />
                     <span>Nghe Eva đọc câu hỏi</span>
                   </button>
-                  <button
-                    type="button"
-                    onClick={startRecordingFlow}
-                    className="px-4 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold transition-colors"
-                  >
-                    Bắt đầu trả lời ngay
-                  </button>
+
                 </div>
               </div>
             )}
@@ -694,7 +691,7 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
                   : isFinalizingAudio
                   ? 'Đang lưu câu trả lời...'
                   : evaVoiceUnavailable
-                  ? 'Hãy bắt đầu trả lời câu hỏi'
+                  ? 'Đang chờ phát câu hỏi'
                   : 'Đang chuẩn bị câu hỏi...'}
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -707,7 +704,7 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
                   : isRecording
                   ? 'Hãy trả lời bằng tiếng Anh. Khi hết giờ máy tự lưu và chuyển sang câu tiếp theo.'
                   : evaVoiceUnavailable
-                  ? 'Bài thi vẫn tiếp tục bình thường, bạn có thể trả lời vào micro bên dưới.'
+                  ? 'Nhấn “Thử phát lại” để nghe câu hỏi. Micro và đồng hồ sẽ chờ.'
                   : 'Vui lòng chờ giây lát...'}
               </p>
             </div>
@@ -771,24 +768,7 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
               </div>
             )}
 
-            {/* Fallback manual start button if waiting idle without error */}
-            {!isPreparingSpeech &&
-              !isPlayingSpeech &&
-              !showReplayCountdown &&
-              !isRecording &&
-              !isFinalizingAudio &&
-              !micDeniedState &&
-              !currentAnswer && (
-                <div>
-                  <button
-                    type="button"
-                    onClick={startRecordingFlow}
-                    className="px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-xl transition-colors"
-                  >
-                    Bắt đầu thu âm ngay
-                  </button>
-                </div>
-              )}
+
           </div>
         </div>
       </div>
